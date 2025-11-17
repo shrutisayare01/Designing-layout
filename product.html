@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Showcase Box</title>
+    <style>
+        .product-card {
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: relative;
+    font-family: Arial, sans-serif;
+}
+
+.wishlist {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #777;
+}
+
+.product-img {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.product-title {
+    margin: 8px 0 2px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.product-subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.rating {
+    background: #4caf50;
+    color: #fff;
+    padding: 2px 6px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.reviews {
+    font-size: 12px;
+    color: #666;
+}
+
+.assured {
+    width: 40px;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.old-price {
+    color: #999;
+    font-size: 14px;
+    text-decoration: line-through;
+}
+
+.discount {
+    color: #388e3c;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.offer {
+    color: #0b7a0b;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+    </style>
+</head>
+<body>
+    <div class="product-card">
+    <div class="wishlist">&#9825;</div>
+
+    <img src="https://m.media-amazon.com/images/I/419KmSr44oL._SY300_SX300_QL70_FMwebp_.jpg" class="product-img" />
+
+    <h3 class="product-title">SAMSUNG Galaxy Watch6 LTE</h3>
+    <p class="product-subtitle">Graphite Strap, 44mm</p>
+
+    <div class="rating-row">
+        <span class="rating">4.3 ★</span>
+        <span class="reviews">(973)</span>
+        <img src="https://www.adgully.com/img/800/68264_fl.png.jpg" class="assured" />
+    </div>
+
+    <div class="price-row">
+        <span class="price">₹18,999</span>
+        <span class="old-price">₹41,999</span>
+        <span class="discount">54% off</span>
+    </div>
+
+    <p class="offer">Bank Offer</p>
+</div>
+
+  </div>
+</body>
+</html>
