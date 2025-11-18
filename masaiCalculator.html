@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Masai Calculator</title>
+  </head>
+  <style>
+    body {
+      text-align: center;
+      background: white;
+      margin: 0;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #0a5d5c;
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+
+    .calculator {
+      width: 300px;
+      margin: auto;
+      padding: 30px;
+      border: 2px solid rgb(220, 220, 220);
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.05);
+      border-radius: 10px;
+    }
+
+    .display {
+      width: 100%;
+      height: 50px;
+      border-radius: 10px;
+      background: #f1f1f1;
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    button {
+      padding: 15px;
+      font-size: 18px;
+      border: none;
+      background: rgb(245, 245, 245);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: rgb(225, 225, 225);
+    }
+
+    .ops {
+      background: black;
+      color: white;
+    }
+
+    .clear {
+      background: red;
+      color: white;
+    }
+  </style>
+  <body>
+    <h1>Masai Calculator</h1>
+
+    <div class="calculator">
+      <div class="display"></div>
+
+      <div class="buttons">
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button class="ops">+</button>
+
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button class="ops">-</button>
+
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button class="ops">x</button>
+
+        <button class="clear">C</button>
+        <button>0</button>
+        <button class="ops">=</button>
+        <button class="ops">/</button>
+      </div>
+    </div>
+  </body>
+</html>

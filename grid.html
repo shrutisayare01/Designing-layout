@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid layout</title>
+</head>
+<style>
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 10px;
+  column-gap: 20px;
+  row-gap: 20px;
+  color: white;
+  margin: auto;
+}
+.container div {
+  background-color: #f1f1f1;
+  padding: 20px;
+  font-size: 30px;
+  text-align: center;
+}
+.container div:nth-child(1) { background: orange; }
+.container div:nth-child(2) { background: rgb(67, 107, 238); }
+.container div:nth-child(3) { background: rgb(216, 178, 9); }
+.container div:nth-child(4) { background: rgb(187, 6, 187); }
+.container div:nth-child(5) { background: green; }
+.container div:nth-child(6) { background: rgb(84, 226, 231); }
+.container div:nth-child(7) { background: rgb(230, 88, 36); }
+.container div:nth-child(8) { background: rgb(54, 136, 230); }
+.container div:nth-child(9) { background: rgb(151, 2, 2); }
+</style>
+<body>
+<div class="container">
+  <div>2.</div>
+  <div>3.</div>
+  <div>4.</div>
+  <div>5.</div>
+  <div>6.</div>
+  <div>1</div>
+  <div>7.</div>
+  <div>8.</div>
+  <div>9.</div>
+</div>
+
+</body>
+</html>
